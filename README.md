@@ -1,6 +1,6 @@
 # Proyek UTS Sains Data - Analisis Graf dengan Neo4j
 
-Repositori ini memuat seluruh dokumentasi, kode pemrosesan data, serta hasil keluaran (output) untuk proyek Ujian Tengah Semester (UTS) mata kuliah Sains Data mengenai pemodelan dan analisis berbasis graf menggunakan Neo4j.
+Repositori ini memuat seluruh dokumentasi, kode pemrosesan data, serta hasil keluaran (output) untuk proyek Ujian Akhir Semester (UAS) mata kuliah Sains Data mengenai pemodelan dan analisis berbasis graf menggunakan Neo4j.
 
 ## Anggota Kelompok 5 (Kelas 2023-E)
 
